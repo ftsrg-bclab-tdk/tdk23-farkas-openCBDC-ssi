@@ -24,6 +24,7 @@ class SentinelController(_name: String, _url: String) : Controller(_name, _url) 
     class TxRecord(
         val from_name: String , val to_name: String , val from_address: String, val to_address: String, val amount: Int, val nonce: String, var status: TxStatus
     ) {
+
         override fun toString(): String {
             return "cbdc:$from_name:$to_name:$from_address:$to_address:$amount:$nonce"
         }

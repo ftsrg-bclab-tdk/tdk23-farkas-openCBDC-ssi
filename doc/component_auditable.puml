@@ -1,14 +1,14 @@
 @startuml
-frame Controllers{
+frame Actors{
 [Central Bank] as CB #YellowGreen
 [Sentinel Guard] as SG #YellowGreen
 [Citizen] as C #YellowGreen
-[Experiment Orchestrator] as O #YellowGreen
-O --> CB
-O --> SG
-O --> C
+' [Experiment Orchestrator] as O #YellowGreen
+' O --> CB
+' O --> SG
+' O --> C
 }
-node "Aries network"{
+node "Aries network - SSI"{
 [Central Bank Agent] as CBA 
 [Sentinel Guard Agent] as SGA
 [Citizen Agent] as CA
@@ -29,9 +29,9 @@ node "openCBDC newtork" {
 [Transacton coordinator] as TC
 }
 
-C <---> CAopenAPI
-CB <---> CBAopenAPI
-SG <---> SGAopenAPI
+C <--> CAopenAPI
+CB <--> CBAopenAPI
+SG <--> SGAopenAPI
 
 CBA -> IP
 CA -> IP
